@@ -1,0 +1,34 @@
+.footer {
+  background: #002244;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 0;
+}
+
+.footer-text {
+  font-size: 18px;
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #dbe9ff;
+}
+
+.footer-copyright {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-note {
+  font-size: 14px;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .footer-text {
+    font-size: 16px;
+  }
+
+  .footer-copy {
+    font-size: 14px;
+  }
+}

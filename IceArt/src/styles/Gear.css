@@ -1,0 +1,82 @@
+.gear {
+  padding: 100px 80px;
+  background: #f9fbff;
+  text-align: center;
+}
+
+.gear-section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  background: linear-gradient(to bottom, #eaf6ff, #ffffff);
+}
+
+.gear-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #002244;
+  margin-bottom: 10px;
+}
+
+.gear-title span {
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #c92a2a;
+  margin: 5px auto 0;
+}
+
+.gear-subtitle {
+  font-size: 18px;
+  color: gray;
+  margin-bottom: 60px;
+}
+
+.gear-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.gear-card {
+  width: 260px;
+  background: white;
+  padding: 35px 25px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.gear-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.gear-icon {
+  font-size: 55px;
+  margin-bottom: 20px;
+  color: #002244;
+}
+
+.gear-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #002244;
+}
+
+.gear-card p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .gear {
+    padding: 80px 20px;
+  }
+
+  .gear-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}

@@ -1,0 +1,95 @@
+.disciplines {
+  padding: 100px 80px;
+  background: #fff;
+  text-align: center;
+}
+
+.disciplines{
+    background: linear-gradient(180deg, #ffffff 0%, #e3f2fd 100%);
+}
+
+.disciplines-section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 100px 20px;
+  background: linear-gradient(to bottom, #f8fcff, #eaf6ff);
+}
+
+.disciplines-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #002244;
+  margin-bottom: 10px;
+}
+
+.disciplines-title span {
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #c92a2a;
+  margin: 5px auto 0;
+}
+
+.disciplines-subtitle {
+  font-size: 18px;
+  color: gray;
+  margin-bottom: 60px;
+}
+
+
+.disciplines-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.disciplines-cards .discipline-icon {
+  color: #002244;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+
+.discipline-card {
+  width: 260px;
+  background: #f9f9f9;
+  padding: 35px 25px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.discipline-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.discipline-card i {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #c92a2a;
+}
+
+.discipline-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #002244;
+}
+
+.discipline-card p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .disciplines {
+    padding: 80px 20px;
+  }
+
+  .discipline-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}

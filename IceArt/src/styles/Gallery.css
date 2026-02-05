@@ -1,0 +1,87 @@
+.gallery-section {
+  padding: 100px 80px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.gallery-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #002244;
+}
+
+.gallery-title span {
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #c92a2a;
+  margin: 5px auto 0;
+}
+
+.gallery-subtitle {
+  font-size: 18px;
+  color: gray;
+  margin-bottom: 70px;
+}
+
+
+.gallery-container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.gallery-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.gallery-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.gallery-image img {
+  width: 420px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.gallery-image img:hover {
+  transform: scale(1.05);
+}
+
+.gallery-text {
+  width: 300px;
+  text-align: left;
+}
+
+.gallery-text h3 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #002244;
+}
+
+@media (max-width: 900px) {
+  .gallery-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gallery-row.reverse {
+    flex-direction: column;
+  }
+
+  .gallery-text {
+    text-align: center;
+  }
+
+  .gallery-image img {
+    width: 100%;
+    max-width: 350px;
+  }
+}
